@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header><h1>WELCOME TO MY PAGE <br> <h3> Created with <mark>HTML 5</mark></h3></h1></header>
+    <nav><ul><li><a href="#about">ABOUT</a></li>
+             <li><a href="#media">MEDIA</a></li>
+             <li><a href="#tabels">TABELS</a></li>
+             <li><a href="#forms">FORMS</a></li>
+            </ul></nav>
+            <hr>
+
+    <main>
+        <section id="about">
+            <h2>SECTION : ABOUT</h2>
+            <p>This is a text with <span style="color: aquamarine;"> inline text</span>.</p>
+            <pre>Thia is an example of abbr: <abbr title="World Health Organization">WHO</abbr></pre>
+            <blockquote cite="www.example.com">This is an example of blockquote.</blockquote>
+             <h2>Lists</h2>
+            <h3>Unordered List</h3>
+            <ul>
+                <li>Item One</li>
+                <li>Item Two</li>
+            </ul>
+
+            <h3>Ordered List</h3>
+            <ol>
+                <li>Step One</li>
+                <li>Step Two</li>
+            </ol>
+        </section>
+        <hr>
+        <section id="media">
+            <h2>SECTION : MEDIA</h2>
+             <p><a href="https://www.google.com" target="_blank">Visit Google</a></p>
+            
+            <figure>
+                <img src="pexels-eberhard-grossgasteiger-691668.jpg" alt="Example Image" width="20%" height="20%">
+                <figcaption>Sample Image with caption</figcaption>
+            </figure>
+
+            <audio controls>
+                <source src="sample.mp3" type="audio/mpeg">
+            </audio>
+
+            <video width="320" height="240" controls>
+                <source src="sample.mp4" type="video/mp4">
+            </video>
+        </section>
+        <hr>
+         <section id="tabels">
+            <h2>SECTION : TABLES</h2>
+            <table border="3">
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>City</th>
+                </tr>
+                <tr>
+                    <td>Ali</td>
+                    <td>25</td>
+                    <td>Karachi</td>
+                </tr>
+                <tr>
+                    <td>Fatime</td>
+                    <td>30</td>
+                    <td>Lahore</td>
+                </tr>
+                <tr>
+                    <td>Alia</td>
+                    <td>22</td>
+                    <td>Islamabad</td>
+                </tr>
+            </table>
+        </section>
+        <hr>
+        <section id="forms">
+            <h2>SECTION : FORMS</h2>
+            <form>
+                <label>Name:</label>
+                <input type="text" id="name" placeholder="Enter your name"><br><br>
+
+                <label >Message:</label>
+                <textarea id="message" rows="3" placeholder="Type your message"></textarea><br><br>
+
+                <label>Gender:</label>
+                <input type="radio" name="ra" value="Male" >
+                <label>Male</label>
+                <input type="radio" name="ra" value="Female" >
+                <Label>Female</Label>
+                <br>
+                <label >Qualification</label>
+                <select name="qu" id="qu"> 
+                    <option value="Matriculation">Matriculation</option>
+                    <option value="Intermidiate">Intermidiate</option>
+                    <option value="Undergraduate">Undergraduate</option>
+                    <option value="Graduate">Graduate</option>
+                    <option value="Postgraduate">Postgraduate</option>
+                </select>
+                
+                <br><br>
+
+                <button type="submit"> submit</button>
+                <button type="reset"> reset</button>
+            </form>
+            <hr>
+    </main>     
+    <footer>  <p> &copy; copyrights are resreved to creator </p></footer>   
+</body>
+</html>
